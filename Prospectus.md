@@ -7,13 +7,19 @@ And a theory that explains exactly how these tables are to be generated and inte
     * See [[Background]]
     * I happened to scan the TDWG vocabulary file and found something about '[taxon concept ids](https://dwc.tdwg.org/terms/#dwc:taxonConceptID)'... 
       this must be a reference to Roger Hyam's document?
-    * I did a lot of work related to this for Open Tree of Life etc.
+    * I did a lot inadequacies of work related to this for Open Tree of Life etc.
 
-2. Identify inadequacies
+1. Survey needs / potential stakeholders
+
+    * RCC5 alignments?
+    * Justification for alignments?
+    * Providing authority information (which checklist was consulted) in DwC taxon tables?
+    * No outside efforts on board (like [Avibase](https://avibase.bsc-eoc.org/checklist.jsp) or [iNaturalist](https://www.inaturalist.org/taxon_changes))
+
+2. Identify challenges
 
     * No task group any TNC work product yet, so not much point in continuing in that 
       venue right now (2020-05-13)
-    * No outside efforts on board (like [Avibase](https://avibase.bsc-eoc.org/checklist.jsp) or [iNaturalist](https://www.inaturalist.org/taxon_changes))
     * Very hard to get agreement within a small group discussion of what words like 'taxon' mean
     * I have always been confused about whether a 'taxon concept' was a bibliographic thing 
       (whose identity is tied to some particular words) or a biological 
