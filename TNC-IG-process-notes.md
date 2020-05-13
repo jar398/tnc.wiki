@@ -19,7 +19,7 @@ Some current work seems to have to producing a document of some kind?  But I hav
 
 ## TDWG process
 
-[TDGW process document]([TDWG process](https://www.tdwg.org/about/process/))
+[TDGW process document](https://www.tdwg.org/about/process/)
 
  * Publications have be produced by a task group
  * A task group has to be convened by an interest group
