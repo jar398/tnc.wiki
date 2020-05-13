@@ -4,18 +4,20 @@ And a theory that explains exactly how these tables are to be generated and inte
 
 1. Survey work to date
 
-    * Oops, I already created a repository for this effort!  I just couldn't remember 
-      what it was called: [here](https://github.com/jar398/biodiversity/wiki/)
+    * See [[Background]]
     * I happened to scan the TDWG vocabulary file and found something about '[taxon concept ids](https://dwc.tdwg.org/terms/#dwc:taxonConceptID)'... 
-      this must be a reference to Roger Hyam's thing?
-    * I did a lot of work related to this for Open Tree of Life
+      this must be a reference to Roger Hyam's document?
+    * I did a lot of work related to this for Open Tree of Life etc.
 
 2. Identify inadequacies
 
-    * No task group for TNC's work yet, so not much point in continuing in that venue (2020-05-13)
+    * No task group any TNC work product yet, so not much point in continuing in that 
+      venue right now (2020-05-13)
+    * No outside efforts on board (like [Avibase](https://avibase.bsc-eoc.org/checklist.jsp) or [iNaturalist](https://www.inaturalist.org/taxon_changes))
     * I have always been confused about whether a 'taxon concept' was a bibliographic thing 
-      (whose identity is tied to some particular words) or a biological thing (which might have multiple equivalent 
-      descriptions).
+      (whose identity is tied to some particular words) or a biological 
+      thing (which might have multiple equivalent 
+      descriptions).  etc.
     * In general nearly everyone gets confused about this.
 
 2. Having done that, check back on the list of goals
