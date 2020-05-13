@@ -32,7 +32,7 @@ And a theory that explains exactly how these tables are to be generated and inte
 
     * TNC seems to have proposed that we not even talk about taxa in our data tables; instead 
       only talk about bibliographic entities.  They're calling these entities 
-      "taxon name usages" which I don't particularly like.
+      "taxon name usages" or TNUs, an idea I like but not a term I like.
 
 3. Analysis
 
