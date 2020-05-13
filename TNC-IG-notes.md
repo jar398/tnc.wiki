@@ -35,7 +35,3 @@ JAR joined TDWG TAG in Oct 2017.
 As of 9 April 2020 there are [22 open issues](https://github.com/tdwg/tnc/issues)
 
 [Meeting notes](https://github.com/tdwg/tnc/wiki) starting November 2018
-
-## Uninformed speculation
-
-It looks like this should be very simple. TNU and RCC5 are straightforward ideas and people are doing them already. TL;DR: add an 'according to' column to the TNU ('taxonID') table of each data set or Darwin Core archive (DwCA), and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
