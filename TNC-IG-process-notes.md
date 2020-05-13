@@ -9,7 +9,7 @@ Work in progress - there is a lot of material to review, especially meeting minu
 * [TCN github repository](https://github.com/tdwg/tnc)
 * Discussion happens in github [issues](https://github.com/tdwg/tnc/issues/) in the repository.  As of 2020-04-09 there were 22 open issues.
 * Is there an email list? I don't know.  Google group?  I don't know.
-* There are some google docs behind closed doors
+* There are some google docs behind closed doors.  These include a draft vocabulary.
 
 ## TNC interest group process
 
