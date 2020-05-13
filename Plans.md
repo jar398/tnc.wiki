@@ -5,7 +5,7 @@ And a theory that explains exactly how these things are to be interpreted.
 1. Survey work to date
 
     * Oops, I already created a repository for this effort!  I just couldn't remember 
-      what it was called: [here](https://github.com/jar398/biodiversity/wiki/TNC-notes)
+      what it was called: [here](https://github.com/jar398/biodiversity/wiki/)
     * I happened to scan the TDWG vocabulary file and found something about '[taxon concept ids](https://dwc.tdwg.org/terms/#dwc:taxonConceptID)'... 
       this must be a reference to Roger Hyam's thing?
     * I did a lot of work related to this for Open Tree of Life
