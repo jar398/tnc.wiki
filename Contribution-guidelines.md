@@ -2,7 +2,7 @@ This wiki is my personal fiefdom for now.  We can move the work elsewhere later.
 
 In the meantime, if I've given you access to update this wiki, please note:
 
-* If you want to say something or make a change you are absolutely sure I'd agree with (e.g. a misspelling, broken link, or something you've cleared with me), go ahead.
+* If you want to say something or make a change you are sure I'd agree with (e.g. fixing a misspelling, broken link, or simple grammar issue, or adding something you've cleared with me), go ahead.
 * If you want to add something in your own voice, create a new page or put it in square brackets, with some kind of signature in either case, e.g. "Roger is wrong about this [no he's not --Roger]".  Unattributed comments should be mine or can be seen as mine.
 * Re copyright and attribution, as a matter of legalities, I'd say this wiki is all CC-BY, with attribution to the list of people contained in this file. You have to agree to that when you contribute. Norms, i.e. what we ought to do as members of a community, may include further non-legal constraints.
 
