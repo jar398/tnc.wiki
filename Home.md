@@ -1,4 +1,4 @@
-Welcome to JAR's taxon names and concepts" wiki!
+Welcome to JAR's "taxon names and concepts" wiki!
 
 [[Justification]] for this repository and wiki
 
