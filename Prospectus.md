@@ -45,4 +45,5 @@ And a theory that explains exactly how these tables are to be generated and inte
 
 4. Propose URIs and document them
 
-5. Maybe: submit for TDWG TAG review and publication ??
+5. Ideally: submit for TDWG TAG review and publication ??  This is a way to make the 
+   URIs easier to find, giving some assurance of documentation quality control and persistent resolution.
