@@ -6,10 +6,7 @@ Even the scope is unclear here.  I assume we are including something about check
 
 1. Survey needs / potential stakeholders
 
-    * RCC5 alignments?
-    * Justification for alignments?
-    * Providing authority information (which checklist was consulted) in DwC taxon tables?
-    * No outside efforts on board (like [Avibase](https://avibase.bsc-eoc.org/checklist.jsp) or [iNaturalist](https://www.inaturalist.org/taxon_changes))
+    * See [[Needs]]
 
 2. Identify challenges
 
