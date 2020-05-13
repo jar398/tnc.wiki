@@ -1,6 +1,4 @@
-At a minimum we need a class for (tables of) relationships / comparisons, with taxon 1, taxon 2, and relationship as columns.
-
-And a theory that explains exactly how these tables are to be generated and interpreted.
+Even the scope is unclear here.  I assume we are including something about checklist alignment, but there seem to be other interests, e.g. accounts of nomenclatural history.
 
 1. Survey work to date
 
@@ -23,8 +21,10 @@ And a theory that explains exactly how these tables are to be generated and inte
       descriptions).  etc.
     * In general nearly everyone gets confused about this. They start to 
       argue and it can be unclear what they're arguing about.
+    * Practical deployment seems to depend on things that are clearly outside the 
+      scope of the TNC group and possibly outside of TDWG, like bibliographic references.
 
-2. Having done that, check back on the list of goals
+2. Having done that, do some triage and prepare a list of goals
 
     * Maybe the goals were wrong or incomplete.
 
@@ -32,11 +32,13 @@ And a theory that explains exactly how these tables are to be generated and inte
 
     * TNC seems to have proposed that we not even talk about taxa in our data tables; instead 
       only talk about bibliographic entities.  They're calling these entities 
-      "taxon name usages" or TNUs, an idea I like but not a term I like.
+      "taxon name usages" or TNUs, an idea I like but not a term I like.  The main point 
+      is that we don't want to create new global, community based identifiers for 'taxon concepts'
+      since that simply creates yet another checklist that has to be aligned.
 
 3. Analysis
 
-    * Here is my latest attempt at a theory, 8 May 2020](https://mumble.net/~jar/tnc/sec-notation.png)
+    * Here is my personal latest attempt at [a theory](https://mumble.net/~jar/tnc/sec-notation.png), 8 May 2020
 
 3. Propose improvements
 
