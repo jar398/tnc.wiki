@@ -1,14 +1,17 @@
 I do keep changing what I say and coming up with new ideas... sorry
 
+[Taxonomy-related links on my pinboard](https://pinboard.in/u:jar/t:taxonomy/)
+
 ## Uninformed speculation
 
-It looks like this should be very simple. TNU and RCC5 are straightforward ideas and people are doing them already. TL;DR: add an 'according to' column to the TNU ('taxonID') table of each data set or Darwin Core archive (DwCA), and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
+ * For checklists: It looks like this should be very simple. TNU and RCC5 are straightforward ideas and people are doing them already. TL;DR: add an 'according to' column to the TNU ('taxonID') table of each data set or Darwin Core archive (DwCA), and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
+* For alignments, create column headings for taxon 1, taxon 2, RCC5 relationship, and something about how somebody came to the conclusion that this is the case.  The rows denote claims (or propositions or relationships), not taxa.  We need a class for claims of this sort.
 
 ## Technical discussion
 
-I think the exposition ought to be very simple, but for some reason when I talk about it I go on and on.
+My current favorite contribution so far (2020-05-13) is a [box and arrow diagram](https://mumble.net/~jar/tnc/sec-notation.png).
 
-My current favorite contribution is a [box and arrow diagram](https://mumble.net/~jar/tnc/sec-notation.png).
+I think the exposition ought to be very simple, but for some reason when I talk about it I go on and on.
 
 [Issue 1 = Taxon, Taxon Concept and Taxon Name Usage: definitions and relationships](https://github.com/tdwg/tnc/issues/1) opened Aug 2018 closed Oct 2018
 
@@ -18,11 +21,11 @@ My current favorite contribution is a [box and arrow diagram](https://mumble.net
 
 ## Uncategorized, possibly irrelevant notes
 
-"Dimitris Koureas is convener of the identifiers task group, Aug 2018;
+* "Dimitris Koureas is convener of the identifiers task group, Aug 2018;
 I did not express interest (or did I?) at the time; I think this is
 about the [GUID applicability
 statement](https://www.tdwg.org/static/pages/standards/guid-as/tdwg_guid_applicability_statement.pdf),
 which I have complained about numerous times (nobody is using LSIDs
 but TDWG appears to still recommend them)."
 
-JAR officially joined the TDWG technical architecture group in Oct 2017, but so far this has just meant attending a few meetings.
+* JAR officially joined the TDWG technical architecture group in Oct 2017, but so far this has just meant attending a few meetings.
