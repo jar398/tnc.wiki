@@ -15,7 +15,7 @@ I'm not sure what the scope of this effort should be, so the following is an inc
 
 ## Projects / organizations that might be interested
 
-    * [Avibase](https://avibase.bsc-eoc.org/checklist.jsp) does its own alignments between checklist versions
-    * [iNaturalist](https://www.inaturalist.org/taxon_changes)) has to detect and cope with changes, which come thick and fast (scalability issue)
-    * EOL, Open Tree, and other aggregators could benefit from taxonomy comparison and update tools
+  * [Avibase](https://avibase.bsc-eoc.org/checklist.jsp) does its own alignments between checklist versions
+  * [iNaturalist](https://www.inaturalist.org/taxon_changes)) has to detect and cope with changes, which come thick and fast (scalability issue)
+  * EOL, Open Tree, and other aggregators could benefit from taxonomy comparison and update tools
 
