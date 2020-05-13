@@ -2,14 +2,13 @@ At a minimum we need a class for (tables of) relationships / comparisons, with t
 
 And a theory that explains exactly how these things are to be interpreted.
 
-[An attempt at a theory, 8 May 2020](https://mumble.net/~jar/tnc/sec-notation.png)
-
 1. Survey work to date
 
     * Oops, I already created a repository for this effort!  I just couldn't remember 
       what it was called: [here](https://github.com/jar398/biodiversity/wiki/TNC-notes)
     * I happened to scan the TDWG vocabulary file and found something about '[taxon concept ids](https://dwc.tdwg.org/terms/#dwc:taxonConceptID)'... 
       this must be a reference to Roger Hyam's thing?
+    * I did a lot of work related to this for Open Tree of Life
 
 2. Identify inadequacies
 
@@ -28,6 +27,10 @@ And a theory that explains exactly how these things are to be interpreted.
     * TNC seems to have proposed that we not even talk about taxa in our data tables; instead 
       only talk about bibliographic entities.  They're calling these entities 
       "taxon name usages" which I don't particularly like.
+
+3. Analysis
+
+    * Here is my latest attempt at a theory, 8 May 2020](https://mumble.net/~jar/tnc/sec-notation.png)
 
 3. Propose improvements
 
