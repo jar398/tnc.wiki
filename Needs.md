@@ -8,7 +8,10 @@ I'm not sure what the scope of this effort should be, so the following is an inc
     * Diff/patch tools - so we can report on and exchange checklist differences in an effective way
 
 * Providing needed input for checklist alignment
-    * Some formalization of 'sec.'  - a taxon name conjoined with a reference to _some particular source_
+    * Some formalization of 'sec.'  - a taxon name conjoined with a reference to 
+      _some particular source_, with the idea that this is a good way to 'identify' 
+      or 'refer to' a 'taxon concept', without having to say what any of that
+      means or what exactly it is you're doing.
 
 * Reasoning about or indexing nomenclatural history??
     * Greg Whitbread's example (private google doc)?  I don't understand what this is for
