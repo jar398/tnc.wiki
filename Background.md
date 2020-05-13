@@ -9,3 +9,4 @@ Anyhow if someone wanted to get up to speed they should read the following, in t
  1. Roger Hyam's effort at TDWG way back when
  1. 1-3 articles by Nico
  1. The TDWG vocabulary file (there's something about '[taxon concept ids](https://dwc.tdwg.org/terms/#dwc:taxonConceptID)'... this must be a reference to Roger Hyam's document?) ... because precedent with TDGW
+ 1. Something about the TNC interest group (not sure what that would be, see [[TNC IG process notes]])
