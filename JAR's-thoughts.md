@@ -5,6 +5,19 @@ I do keep changing what I say and coming up with new ideas... sorry
 
 It looks like this should be very simple. TNU and RCC5 are straightforward ideas and people are doing them already. TL;DR: add an 'according to' column to the TNU ('taxonID') table of each data set or Darwin Core archive (DwCA), and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
 
-## Foo
+## Technical discussion
+
+[Issue 1 = Taxon, Taxon Concept and Taxon Name Usage: definitions and relationships](https://github.com/tdwg/tnc/issues/1) opened Aug 2018 closed Oct 2018
+
+[Issue 48 = very long thread that I trolled](https://github.com/tdwg/tnc/issues/48)
+
+## Uncategorized, possibly irrelevant notes
+
+"Dimitris Koureas is convener of the identifiers task group, Aug 2018;
+I did not express interest (or did I?) at the time; I think this is
+about the [GUID applicability
+statement](https://www.tdwg.org/static/pages/standards/guid-as/tdwg_guid_applicability_statement.pdf),
+which I have complained about numerous times (nobody is using LSIDs
+but TDWG appears to still recommend them)."
 
 JAR officially joined the TDWG technical architecture group in Oct 2017, but so far this has just meant attending a few meetings.
