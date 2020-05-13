@@ -13,19 +13,24 @@ Work in progress - I still need to review meeting minutes
 
 ## TNC interest group process
 
-[Charter](https://github.com/tdwg/tnc/blob/master/charter.md) - whether draft or approved, I don't know, but I assume not approved since there is an open [issue](https://github.com/tdwg/tnc/issues/12) to revise the charter
+[Draft charter](https://github.com/tdwg/tnc/blob/master/charter.md) - I doubt this has been approved since there is an open [issue](https://github.com/tdwg/tnc/issues/12) to revise the charter
 
-Some current work seems to have to producing a document of some kind?  But I haven't yet found out what kind, and no task group has been convened AFAICT, as would be required by the TDWG process.  A TDWG task group has to be chartered by an interest group, and maybe TNC isn't an IG yet because the charter isn't approved and/or annual reports haven't been filed ???
-
-An interest group of this name was [mentioned in 2015](https://github.com/tdwg/infrastructure/issues/8#issuecomment-124527801) with Rich Pyle as convener.  Does that mean the group already has a charter and annual reports?  Or did the group close and then reopen (in which case it needs a charter)?
+Some current work seems to have to producing a document of some kind?  But I haven't yet found out what kind, and no practical problem or pain point has been identified as the one that needs to be solved.
 
 ## TDWG process
 
-[TDWG process](https://www.tdwg.org/about/process/) - says 1. EC has to approve charter, 2. IG has to submit annual reports to EC, 3. IG has to create task forces to create 'products'
+[TDGW process document]([TDWG process](https://www.tdwg.org/about/process/))
 
-Dimitris Koureas is convener of identifiers task group, Aug 2018; I did not express interest (or did I?) at the time; I think this is about the [GUID applicability statement](https://www.tdwg.org/static/pages/standards/guid-as/tdwg_guid_applicability_statement.pdf), which I have complained about numerous times (nobody is using LSIDs but TDWG appears to still recommend them).
+ * Publications have be produced by a task group
+ * A task group has to be convened by an interest group
+ * An interest group has to 
+    * have a charter
+    * that has been approved by the TDWG executive committee
+    * submit annual reports
 
-JAR joined TDWG TAG in Oct 2017.
+None of these has happened as far as I can tell.
+
+An interest group of this name was [mentioned in 2015](https://github.com/tdwg/infrastructure/issues/8#issuecomment-124527801) with Rich Pyle as convener.  Does that mean the group already has a charter and annual reports?  Or did the group close and then reopen (in which case it needs a charter)?
 
 ## Technical discussion
 
