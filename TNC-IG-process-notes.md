@@ -1,6 +1,6 @@
 Taxon names and concepts interest group - what is it?  What has it done / decided?
 
-Work in progress - I still need to review meeting minutes
+Work in progress - there is a lot of material to review, especially meeting minutes
 
 ## TNC interest group fora and artifacts
 
