@@ -4,7 +4,7 @@ Work in progress - there is a lot of material to review, especially meeting minu
 
 ## TNC interest group fora and artifacts
 
-* [Main TNC page on TDWG web site](hhttps://github.com/tdwg/tnc/issues/ttps://www.tdwg.org/community/tnc/) - undated but shows Niels as convener.
+* [Main TNC page on TDWG web site](https://www.tdwg.org/community/tnc/) - undated but shows Niels as convener.
 * [Meeting notes](https://github.com/tdwg/tnc/wiki) starting November 2018.  No minutes from recent 'hackathon'.
 * [TCN github repository](https://github.com/tdwg/tnc)
 * Discussion happens in github [issues](https://github.com/tdwg/tnc/issues/) in the repository.  As of 2020-04-09 there were 22 open issues.
