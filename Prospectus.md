@@ -5,9 +5,6 @@ And a theory that explains exactly how these tables are to be generated and inte
 1. Survey work to date
 
     * See [[Background]]
-    * I happened to scan the TDWG vocabulary file and found something about '[taxon concept ids](https://dwc.tdwg.org/terms/#dwc:taxonConceptID)'... 
-      this must be a reference to Roger Hyam's document?
-    * I did a lot inadequacies of work related to this for Open Tree of Life etc.
 
 1. Survey needs / potential stakeholders
 
