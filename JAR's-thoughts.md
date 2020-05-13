@@ -2,9 +2,11 @@ I do keep changing what I say and coming up with new ideas... sorry
 
 [Taxonomy-related links on my pinboard](https://pinboard.in/u:jar/t:taxonomy/)
 
+It looks like this should be very simple. TNU and RCC5 are straightforward ideas and people are using them fruitfully already. Coming up with column headings shouldn't be too hard, coming up with a semantics for them is a bit harder, doing it in RDF is harder yet, and doing it in OWL is harder still, but still feasible I think.
+
 ## Uninformed speculation
 
- * For checklists: It looks like this should be very simple. TNU and RCC5 are straightforward ideas and people are doing them already. TL;DR: add an 'according to' column to the TNU ('taxonID') table of each data set or Darwin Core archive (DwCA), and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
+ * For checklists: Add an 'according to' column to the TNU ('taxonID') table of each data set or Darwin Core archive (DwCA), and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
 * For alignments, create column headings for taxon 1, taxon 2, RCC5 relationship, and something about how somebody came to the conclusion that this is the case.  The rows denote claims (or propositions or relationships), not taxa.  We need a class for claims of this sort.
 
 ## Technical discussion
