@@ -1,0 +1,39 @@
+At a minimum we need a class for (tables of) relationships / comparisons, with taxon 1, taxon 2, and relationship as columns.
+
+And a theory that explains exactly how these things are to be interpreted.
+
+[An attempt at a theory, 8 May 2020](https://mumble.net/~jar/tnc/sec-notation.png)
+
+1. Survey work to date
+
+    * Oops, I already created a repository for this effort!  I just couldn't remember 
+      what it was called: [here](https://github.com/jar398/biodiversity/wiki/TNC-notes)
+    * I happened to scan the TDWG vocabulary file and found something about '[taxon concept ids](https://dwc.tdwg.org/terms/#dwc:taxonConceptID)'... 
+      this must be a reference to Roger Hyam's thing?
+
+2. Identify inadequacies
+
+    * No task group for TNC's work yet, so not much point in continuing in that venue (2020-05-13)
+    * I have always been confused about whether a 'taxon concept' was a bibliographic thing 
+      (whose identity is tied to some particular words) or a biological thing (which might have multiple equivalent 
+      descriptions).
+    * In general nearly everyone gets confused about this.
+
+2. Having done that, check back on the list of goals
+
+    * Maybe the goals were wrong or incomplete.
+
+2. Identify good ideas that are circulating
+
+    * TNC seems to have proposed that we not even talk about taxa in our data tables; instead 
+      only talk about bibliographic entities.  They're calling these entities 
+      "taxon name usages" which I don't particularly like.
+
+3. Propose improvements
+
+    * Seems like clear, operational advice is the main thing lacking.  Needs to be clear
+      what we consider a misapplication of the URIs as well as an application.
+
+4. Propose URIs and document them
+
+5. Maybe: submit for TDWG TAG review and publication ??
