@@ -15,8 +15,7 @@ And a theory that explains exactly how these tables are to be generated and inte
 
 2. Identify challenges
 
-    * No task group any TNC work product yet, so not much point in continuing in that 
-      venue right now (2020-05-13)
+    * Process issues (TNC status unclear, no task group for work product (2020-05-13))
     * Very hard to get agreement within a small group discussion of what words like 'taxon' mean
     * I have always been confused about whether a 'taxon concept' was a bibliographic thing 
       (whose identity is tied to some particular words) or a biological 
