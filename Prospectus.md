@@ -1,6 +1,6 @@
 At a minimum we need a class for (tables of) relationships / comparisons, with taxon 1, taxon 2, and relationship as columns.
 
-And a theory that explains exactly how these things are to be interpreted.
+And a theory that explains exactly how these tables are to be generated and interpreted.
 
 1. Survey work to date
 
