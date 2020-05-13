@@ -13,9 +13,9 @@ Work in progress - there is a lot of material to review, especially meeting minu
 
 ## TNC interest group process
 
-[Draft charter](https://github.com/tdwg/tnc/blob/master/charter.md) - I doubt this has been approved since there is an open [issue](https://github.com/tdwg/tnc/issues/12) to revise the charter
+[Charter](https://github.com/tdwg/tnc/blob/master/charter.md) - but there is an open [issue](https://github.com/tdwg/tnc/issues/12) to revise it ....
 
-Some current work seems to have to producing a document of some kind?  But I haven't yet found out what kind, and no practical problem or pain point has been identified as the one that needs to be solved.
+Some current work seems to have to producing a document of some kind?  But I haven't yet found out what kind, and no practical problem or pain point has been identified as the one that needs to be solved by a document.
 
 ## TDWG process
 
@@ -24,8 +24,8 @@ Some current work seems to have to producing a document of some kind?  But I hav
  * Publications have be produced by a task group
  * A task group has to be convened by an interest group
  * An interest group has to 
-    * have a charter
-    * that has been approved by the TDWG executive committee
+    * have a [charter](https://github.com/tdwg/tnc/blob/master/charter.md)
+    * that has been approved by the TDWG executive committee (has it? Steve Baskauf says yes)
     * submit annual reports
 
 None of these has happened as far as I can tell.
