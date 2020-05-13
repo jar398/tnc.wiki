@@ -1,15 +1,18 @@
 I do keep changing what I say and coming up with new ideas... sorry
 
-
 ## Uninformed speculation
 
 It looks like this should be very simple. TNU and RCC5 are straightforward ideas and people are doing them already. TL;DR: add an 'according to' column to the TNU ('taxonID') table of each data set or Darwin Core archive (DwCA), and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
 
 ## Technical discussion
 
+I think the exposition ought to be very simple, but for some reason when I talk about it I go on and on.
+
 [Issue 1 = Taxon, Taxon Concept and Taxon Name Usage: definitions and relationships](https://github.com/tdwg/tnc/issues/1) opened Aug 2018 closed Oct 2018
 
 [Issue 48 = very long thread that I trolled](https://github.com/tdwg/tnc/issues/48)
+
+[Very long blog post](https://odontomachus.wordpress.com/2020/03/22/thoughts-on-taxonrelationshipassertion/)
 
 ## Uncategorized, possibly irrelevant notes
 
