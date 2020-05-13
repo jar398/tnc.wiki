@@ -1,7 +1,5 @@
 I do keep changing what I say and coming up with new ideas... sorry
 
-[Taxonomy-related links on my pinboard](https://pinboard.in/u:jar/t:taxonomy/)
-
 It looks like this should be very simple. TNU and RCC5 are straightforward ideas and people are using them fruitfully already. Coming up with column headings shouldn't be too hard, coming up with a semantics for them is a bit harder, doing it in RDF is harder yet, and doing it in OWL is harder still, but still feasible I think.
 
 ## Uninformed speculation
