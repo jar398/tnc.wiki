@@ -21,7 +21,8 @@ And a theory that explains exactly how these tables are to be generated and inte
       (whose identity is tied to some particular words) or a biological 
       thing (which might have multiple equivalent 
       descriptions).  etc.
-    * In general nearly everyone gets confused about this.
+    * In general nearly everyone gets confused about this. They start to 
+      argue and it can be unclear what they're arguing about.
 
 2. Having done that, check back on the list of goals
 
