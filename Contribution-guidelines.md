@@ -10,4 +10,4 @@ In the meantime, if I've given you access to update this wiki, please note:
 
 ## Contributors
 
-* Jonathan Rees
+* [Jonathan Rees](https://github.com/jar398) (also: [home page](http://mumble.net/~jar/))
