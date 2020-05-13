@@ -31,11 +31,3 @@ Some current work seems to have to producing a document of some kind?  But I hav
 None of these has happened as far as I can tell.
 
 An interest group of this name was [mentioned in 2015](https://github.com/tdwg/infrastructure/issues/8#issuecomment-124527801) with Rich Pyle as convener.  Does that mean the group already has a charter and annual reports?  Or did the group close and then reopen (in which case it needs a charter)?
-
-## Technical discussion
-
-[Issue 1 = Taxon, Taxon Concept and Taxon Name Usage: definitions and relationships](https://github.com/tdwg/tnc/issues/1) opened Aug 2018 closed Oct 2018
-
-[Issue 48 = very long thread that I trolled](https://github.com/tdwg/tnc/issues/48)
-
-
