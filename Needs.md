@@ -4,7 +4,7 @@ Efforts like this (recommending elements of some exchange format) should be base
 
 This is what I (JAR) personally care about right now.
 
-I need to know what URIs go in the columns of my CSV files, and what they "mean" i.e. what other people are going to know about these URIs to help them interpret these files and make more of them.  First, generating alignment and patch files:
+I need to know what URIs go in the columns of my CSV files, and what they "mean" i.e. what other people are going to know about these URIs to help them interpret these files and make more like them.  First, generating alignment and patch files:
 
    * Simple RCC5 statements - rows that say A and B are related by `=`, `<`, `>`, `<>` (overlap without containingment), `!` (disjoint)
    * Comparison reports (what is different between two checklists and how?)
