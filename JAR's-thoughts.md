@@ -11,7 +11,7 @@ It looks like this should be very simple. TNU and RCC5 are straightforward ideas
 
 My current favorite contribution so far (2020-05-13) is this [box and arrow diagram](https://mumble.net/~jar/tnc/sec-notation.png).
 
-I think the exposition ought to be very simple, but for some reason when I talk about it I go on and on.
+I think the exposition ought to be very simple, but for some reason when I (and others) talk about it I go on and on.
 
 [Issue 1 = Taxon, Taxon Concept and Taxon Name Usage: definitions and relationships](https://github.com/tdwg/tnc/issues/1) opened Aug 2018 closed Oct 2018
 
