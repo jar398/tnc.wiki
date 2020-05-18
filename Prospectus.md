@@ -23,7 +23,7 @@ Even the scope is unclear here.  I assume we are including something about check
 
 2. Having done that, do some triage and prepare a list of goals
 
-   * Maybe the goals were wrong or incomplete.
+   * Maybe initial ideas about goals were wrong or incomplete.
    * What sort of 'product' (document/tool) is needed; who does it benefit and how
 
 2. Identify good ideas that are circulating
