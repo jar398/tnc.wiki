@@ -23,13 +23,14 @@ Even the scope is unclear here.  I assume we are including something about check
 
 2. Having done that, do some triage and prepare a list of goals
 
-    * Maybe the goals were wrong or incomplete.
+   * Maybe the goals were wrong or incomplete.
+   * What sort of 'product' (document/tool) is needed; who does it benefit and how
 
 2. Identify good ideas that are circulating
 
     * TNC seems to have proposed that we not even talk about taxa in our data tables; instead 
       only talk about bibliographic entities.  They're calling these entities 
-      "taxon name usages" or TNUs, an idea I like but not a term I like.  The main point 
+      "taxon name usages" or TNUs, an idea I like but not a term I like.  The main concern 
       is that we don't want to create new global, community based identifiers for 'taxon concepts'
       since that simply creates yet another checklist that has to be aligned.
 
@@ -39,8 +40,9 @@ Even the scope is unclear here.  I assume we are including something about check
 
 3. Propose improvements
 
-    * Seems like clear, operational advice is the main thing lacking.  Needs to be clear
-      what we consider a misapplication of the URIs as well as an application.
+   * Seems like clear, operational advice that 'names names' is the main thing lacking.
+   * It needs to be clear
+      what we consider misapplication of the vocabulary, as well as application.
 
 4. Propose URIs and document them
 
