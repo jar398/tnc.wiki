@@ -7,7 +7,7 @@ Work in progress - there is a lot of material to review, especially meeting minu
 * [Main TNC page on TDWG web site](https://www.tdwg.org/community/tnc/) - undated but shows Niels as convener.
 * [Meeting notes](https://github.com/tdwg/tnc/wiki) starting November 2018.  No minutes from recent 'hackathon'.
 * [TCN github repository](https://github.com/tdwg/tnc)
-* Discussion happens in github [issues](https://github.com/tdwg/tnc/issues/) in the repository.  As of 2020-04-09 there were 22 open issues.
+* Discussion happens in github [issues](https://github.com/tdwg/tnc/issues/) in the repository.  As of 2020-04-09 there were 22 open issues.  [Issue 12](https://github.com/tdwg/tnc/issues/12) is about revising the charter.  [Issue 52](https://github.com/tdwg/tnc/issues/52) is about creating a 'task group' for preparing a 'product' (i.e. document).
 * Is there an email list? I don't know.  Google group?  I don't know.
 * There are eight or so documents behind closed doors that saw group input on a 'hackathon' on 2020-04-09.  These include a draft vocabulary, references list, an example, and so on.
 
