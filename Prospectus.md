@@ -19,7 +19,7 @@ Even the scope is unclear here.  I assume we are including something about check
     * In general nearly everyone gets confused about this. They start to 
       argue and it can be unclear what they're arguing about.
     * Practical deployment seems to depend on things that are clearly outside the 
-      scope of the TNC group and possibly outside of TDWG, like bibliographic references.
+      scope of the TNC group and possibly outside of TDWG, like [bibliographic references](https://github.com/tdwg/tnc/issues/49).
 
 2. Having done that, do some triage and prepare a list of goals
 
