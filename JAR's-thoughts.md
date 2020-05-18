@@ -2,10 +2,15 @@ I do keep changing what I say and coming up with new ideas... sorry
 
 It looks like this should be very simple. TNU and RCC5 are straightforward ideas and people are using them fruitfully already. Coming up with column headings shouldn't be too hard, coming up with a semantics for them is a bit harder, doing it in RDF is harder yet, and doing it in OWL is harder still, but still feasible I think.
 
-## Uninformed speculation
+## Alignments
+
+An alignment is a set of relationships or 'articulations'.  Articulations are expressed either pairwise (A and B are related by `<` `=` etc.) or via mutual disjoitness statements (A, B, C, ... are mutually disjoint).  The latter could be expressed by the former, with either redundancy (writing n^2 pairwise articulations) or a distracting and annoying structure (putting A, B, C, ... into an arbitrary well-balanced binary tree with a meaningless `<`, and asserting disjointness of n fictional unions).
+
+## Speculation about column headings
 
  * For checklists: Add an 'according to' column to the TNU ('taxonID') table of each data set or Darwin Core archive (DwCA), and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
 * For alignments, create column headings for taxon 1, taxon 2, RCC5 relationship, and something about how somebody came to the conclusion that this is the case.  The rows denote claims (or propositions or relationships), not taxa.  We need a class for claims of this sort.
+* Or, you could add columns to a taxon table (taxon A is related to B by RB, to C by RC, and so on).  This is essentially how parentNameUsageId and acceptedNameUsageId work in Darwin Core.
 
 ## Technical discussion
 
