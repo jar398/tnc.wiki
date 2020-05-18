@@ -28,6 +28,6 @@ Some current work seems to have to producing a document of some kind?  But I hav
     * that has been approved by the TDWG executive committee (has it? Steve Baskauf says yes)
     * submit annual reports
 
-None of these has happened as far as I can tell.
+Looks to me like as if IG might have lapsed due to failure to submit annual reports. Update 2020-05-18: [Steve Baskauf thinks](https://github.com/tdwg/tnc/issues/12#issuecomment-628097918) the IG is perfectly legit.
 
-An interest group of this name was [mentioned in 2015](https://github.com/tdwg/infrastructure/issues/8#issuecomment-124527801) with Rich Pyle as convener.  Does that mean the group already has a charter and annual reports?  Or did the group close and then reopen (in which case it needs a charter)?
+An interest group of this name was [mentioned in 2015](https://github.com/tdwg/infrastructure/issues/8#issuecomment-124527801) with Rich Pyle as convener.
