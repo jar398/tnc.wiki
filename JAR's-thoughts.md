@@ -4,7 +4,7 @@ It looks like this should be very simple. TNU and RCC5 are straightforward ideas
 
 ## Use case: alignments
 
-An alignment is a set of relationships or 'articulations'.  Articulations are expressed either pairwise (A and B are related by `<` `=` etc.) or via mutual disjoitness statements (A, B, C, ... are mutually disjoint).  The latter could be expressed by the former, with either redundancy (writing n^2 pairwise articulations) or a distracting and annoying structure (putting A, B, C, ... into an arbitrary well-balanced binary tree with a meaningless `<`, and asserting disjointness of n fictional unions).
+An alignment is a set of relationships or 'articulations'.  Articulations are expressed either pairwise (A and B are related by `<` `=` etc.) or via mutual disjoitness statements (A, B, C, ... are mutually disjoint).  The latter could be expressed by the former, with either redundancy (writing n^2 pairwise articulations) or a distracting and annoying structure (putting A, B, C, ... into an arbitrary well-balanced binary tree with a meaningless `<`, n disjointness statements about fictional unions). I guess this is unclear and I could explain better.
 
 ### Speculation about column headings
 
