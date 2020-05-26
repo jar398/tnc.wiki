@@ -30,7 +30,7 @@ I have not studied this use case or the proposals but it has come up in discussi
   * The ASU BioKIC project is doing work in this area with an aim to making taxonomy and checklist polymorphism more manageable for users including conservation efforts and data aggregators
   * [Avibase](https://avibase.bsc-eoc.org/checklist.jsp) does its own alignments between checklist versions
   * [iNaturalist](https://www.inaturalist.org/taxon_changes)) has to detect and cope with changes, which come thick and fast (scalability issue)
-  * EOL, Open Tree, and other aggregators could benefit from taxonomy comparison and update tools
+  * EOL, Open Tree, and other aggregators could benefit from taxonomy comparison, update, and patch tools
 
   * [Johan Liljeblad comments on the TDWG TNC](https://github.com/tdwg/tnc/issues/12#issuecomment-628071965): "Since there is not yet a standard for this, we cannot include this kind of information when exporting, e.g. a DwC-A to GBIF. I've worked with this system for over ten years now, and could provide use cases."
   * [Hilmar Lapp](https://github.com/tdwg/tnc/issues/12#issuecomment-628075998): "We need a taxon concept vocabulary within Phyloref, and so far we have been borrowing from the earlier TDWG Taxon Concept and Taxon Name ontologies"
