@@ -2,6 +2,7 @@
 Most sources of interest are probably listed in one of the following places
  * my [taxonomy-related links on pinboard](https://pinboard.in/u:jar/t:taxonomy/)
  * the list already compiled by the TNC group (in private google doc)
+ * [iDigBio discussion 2018-06-05](https://www.idigbio.org/wiki/index.php/Taxon_concept_discussion)
 
 Anyhow if someone wanted to get up to speed they should read the following, in this order:
 
